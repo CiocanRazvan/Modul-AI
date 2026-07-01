@@ -1,0 +1,11 @@
+.venv/
+.scannerwork/
+__pycache__/
+*.pyc
+.env
+.coverage
+
+.idea/
+venv_activate.txt
+sonar-project.properties
+.coderabbit.yaml
